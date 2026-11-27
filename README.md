@@ -24,20 +24,6 @@ This project is an educational Proof of Concept built with pure Python. It demon
 * **Metadata Cleanup:** Updates the mock OS profile registry (`system_userlist.meta`) to leave zero traces of a secondary workspace.
 * **Zero Dependencies:** Written using only standard Python 3 libraries (`os`, `hashlib`, `secrets`, `string`, `time`).
 
-### 🚀 How to Run
-
-#### 1. Prerequisites
-* **Linux / macOS / Windows:** Python 3.x (no third-party packages required).
-
-#### 2. Execution
-Clone the repository and run the script:
-```bash
-git clone https://github.com
-cd YOUR_REPO
-python main.py
-```
-*Replace `main.py` with the actual name of your script file.*
-
 ### ⚠️ Security Notice
 This script is an educational prototype demonstrating profile isolation and cryptographic erasure logic. For demonstration clarity, it uses a custom `SHA-256` + `XOR` stream cipher and single-pass PIN hashing. Production systems must use authenticated encryption (**AES-GCM** / **ChaCha20-Poly1305**) and salted memory-hard KDFs (**Argon2id** / **PBKDF2**).
 
@@ -56,18 +42,8 @@ This project is licensed under the **BSD Zero Clause License (0BSD)** — feel f
 * **Зачистка метаданных:** Системный реестр профилей (`system_userlist.meta`) перезаписывается так, чтобы в системе не оставалось следов существования второго пространства.
 * **Без сторонних зависимостей:** Используется только стандартная библиотека Python 3 (`os`, `hashlib`, `secrets`, `string`, `time`).
 
-### 🚀 Как запустить
-
-#### 1. Подготовка
-* **Linux / macOS / Windows:** Нужен только Python 3.x (установка дополнительных библиотек не требуется).
-
-#### 2. Запуск
-Скачайте DuressSIM.py
-python DuressSIM.py
-```
-
-### ⚠️ Важное примечание по безопасности
+ ⚠️ Важное примечание по безопасности
 Скрипт создан исключительно для демонстрации логики управления профилями и криптографического стирания. Для наглядности в коде используется потоковый шифр на базе `SHA-256` + `XOR` и одиночное хеширование PIN. В боевых системах должны применяться аутентифицированное шифрование (**AES-GCM** / **ChaCha20-Poly1305**) и стойкие функции формирования ключа с солью (**Argon2id** / **PBKDF2**).
 
-### 📄 Лицензия
+📄 Лицензия
 Этот проект распространяется под лицензией **MIT** — вы можете свободно использовать, изменять и внедрять этот код и идею без каких-либо ограничений!

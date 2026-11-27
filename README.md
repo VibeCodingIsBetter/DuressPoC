@@ -28,7 +28,7 @@ This project is an educational Proof of Concept built with pure Python. It demon
 This script is an educational prototype demonstrating profile isolation and cryptographic erasure logic. For demonstration clarity, it uses a custom `SHA-256` + `XOR` stream cipher and single-pass PIN hashing. Production systems must use authenticated encryption (**AES-GCM** / **ChaCha20-Poly1305**) and salted memory-hard KDFs (**Argon2id** / **PBKDF2**).
 
 ### 📄 License
-This project is licensed under the **BSD Zero Clause License (0BSD)** — feel free to use, modify, and share without any restrictions!
+This project is licensed under the **MIT** — feel free to use, modify, and share without any restrictions!
 
 ---
 
